@@ -1,10 +1,17 @@
-NA.SHORIF ওয়েবসাইট — বাংলা নির্দেশিকা
+NA.SHORIF ওয়েবসাইট — আপডেটেড ফাইল
 
-১) index.html, style.css, script.js এবং assets ফোল্ডার একই জায়গায় রাখুন।
-২) index.html হলো মূল পেজ।
-৩) assets/profile.jpg-এ আপনার দেওয়া নতুন প্রোফাইল ছবি ব্যবহার করা হয়েছে।
-৪) Facebook, TikTok, YouTube ও Instagram-এর দেওয়া লিংকগুলো বসানো হয়েছে।
-৫) Apps-এর Download APK বাটনে আপনার আসল APK ফাইলের লিংক বসাতে হবে।
-৬) Gallery-র বাকি ছবিগুলোর জায়গায় আপনার পছন্দের ছবি বসাতে হবে।
-৭) GitHub Pages-এ প্রকাশ করতে সব ফাইল repository-র root-এ আপলোড করুন; index.html root-এ থাকতে হবে।
-৮) এই প্যাকেজটি নতুন ডিজাইনের ফাইল; GitHub-এ আপলোড না করা পর্যন্ত লাইভ সাইট বদলাবে না।
+এই প্যাকেজে আপনার দেওয়া আসল প্রোফাইল ছবি যুক্ত করা হয়েছে।
+
+GitHub-এ আপলোডের সময় ZIP-এর ভেতরের ফাইলগুলো বের করে Repository-র মূল ফোল্ডারে রাখুন:
+- index.html
+- style.css
+- script.js
+- profile.jpg
+- assets/profile.jpg
+- README-BN.txt
+
+ছবির জন্য index.html এখন assets/profile.jpg ব্যবহার করে। তাই assets ফোল্ডারসহ আপলোড করবেন।
+
+Facebook, TikTok, YouTube ও Instagram-এর লিংক যুক্ত আছে। APK ডাউনলোড বাটনগুলোতে এখনো আসল APK ফাইলের URL বসাতে হবে। গ্যালারির অতিরিক্ত ছবিগুলোও পরে যোগ করতে হবে।
+
+সব ফাইল আপলোড করে main branch-এ Commit changes দিন। এরপর GitHub Pages deployment শেষ হলে সাইটে Refresh দিন।
