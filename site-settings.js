@@ -1,9 +1,9 @@
 // WEBSITE SETTINGS — এখানে নিজের তথ্য পরিবর্তন করুন।
 // ছবি/লোগো/APK বদলালে ফাইলটি একই ফোল্ডারে রেখে নিচের নাম আপডেট করুন।
 window.SITE_SETTINGS = {
-  "siteName": "N.F.SHORIF",
+  "siteName": "NA.SHORIF",
   "tagline": "DREAM BIG · BE SUCCESSFUL",
-  "heroTitle": "N.F.SHORIF",
+  "heroTitle": "NA.SHORIF",,
   "heroRole": "Content Creator | Digital Creator | Tech Lover",
   "heroQuote": "Always try to learn something new, and share the best with everyone.",
   "welcomeText": "আমি N.F.SHORIF। প্রযুক্তি, নতুন কিছু শেখা এবং নিজের কাজ সবার সঙ্গে শেয়ার করতে ভালোবাসি। এই ওয়েবসাইট আমার ডিজিটাল ঠিকানা।",
