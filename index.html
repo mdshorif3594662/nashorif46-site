@@ -1,101 +1,62 @@
 <!doctype html>
-<html lang="bn">
+<html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#090806">
-<meta name="description" content="N.F.SHORIF official personal website">
-<title>NA.SHORIF | Official Website</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#080806;--card:#11110f;--gold:#f2c94c;--gold2:#ffe39a;--muted:#c3bda9;--line:#6b5320}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}
-body{margin:0;background:radial-gradient(ellipse at 50% -10%,#35270c 0,transparent 40%),var(--bg);color:#fff;font-family:"Noto Sans Bengali",sans-serif;line-height:1.65}
-a{color:inherit;text-decoration:none}.wrap{width:min(1180px,94%);margin:auto}
-header{position:sticky;top:0;z-index:10;background:#090806ed;border-bottom:1px solid var(--line);backdrop-filter:blur(14px)}
-.nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-.brand{font:800 1.4rem Poppins,sans-serif;letter-spacing:2px;color:var(--gold)}.brand small{display:block;font:600 .58rem Poppins,sans-serif;letter-spacing:2.2px;color:#ddd}
-nav{display:flex;gap:17px;align-items:center;flex-wrap:wrap}nav a{font-size:.84rem;color:#eee}nav a:hover{color:var(--gold)}
-.hero{padding:64px 0 55px;background:linear-gradient(90deg,#050505e8,#080806b8),radial-gradient(ellipse at 20% 50%,#7b4b08,transparent 42%)}
-.hero-grid{display:grid;grid-template-columns:300px 1fr 210px;align-items:center;gap:34px}
-.portrait-wrap{width:255px;height:255px;border-radius:50%;padding:7px;background:linear-gradient(135deg,#fff0a8,#b17b05,#ffdf69);box-shadow:0 0 45px #e7ae2b55;margin:auto}
-.portrait-wrap img{width:100%;height:100%;object-fit:cover;object-position:center 23%;border-radius:50%;border:4px solid #0b0905}
-.script{font:italic 2rem Georgia,serif}.name{font:800 clamp(2.8rem,6vw,5rem)/1.08 Poppins,sans-serif;color:var(--gold);letter-spacing:1px;margin:5px 0}
-.role{color:var(--gold2);font-weight:700}.quote{color:#e5e0d4;font-style:italic;max-width:560px;margin:15px 0 22px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:linear-gradient(135deg,#ffe27b,#d69b0c);color:#171107;border:1px solid #ffe69a;border-radius:30px;padding:10px 20px;font-weight:800;cursor:pointer}
-.btn.alt{background:transparent;color:var(--gold2);border-color:var(--gold)}
-.follow h3{color:var(--gold);margin:0 0 10px}.follow a{display:flex;align-items:center;gap:10px;padding:8px 0;color:#eee;font-weight:600}.follow b{display:grid;place-items:center;width:36px;height:36px;border-radius:11px;background:#1c1c1c;color:var(--gold);font:700 1.1rem Poppins}
-section{padding:48px 0;border-top:1px solid #4d3a16}.section-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:18px}
-h2{font:800 1.8rem Poppins,"Noto Sans Bengali",sans-serif;color:var(--gold);margin:0}.sub{color:var(--muted);margin:0}
-.apps{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}
-.card{background:linear-gradient(145deg,#191916,#0e0e0c);border:1px solid #806324;border-radius:17px;padding:17px;box-shadow:0 10px 25px #0005}
-.app{display:flex;flex-direction:column;min-height:220px}.app-top{display:flex;align-items:center;gap:12px}
-.app-logo{width:65px;height:65px;flex:none;object-fit:contain;border:2px solid var(--gold);border-radius:16px;padding:3px;background:#080808}
-.card h3{font-size:1.08rem;margin:0;color:#fff}.card p{font-size:.86rem;color:var(--muted);margin:7px 0}
-.meta{font-size:.78rem;color:var(--gold2);margin:12px 0}.download{margin-top:auto;width:100%;padding:9px 12px;border-radius:25px;text-align:center;background:var(--gold);color:#151006;font-weight:800}
-.tiles{display:grid;grid-template-columns:1.1fr 1fr 1.1fr;gap:15px;margin-top:18px}
-.tile{min-height:210px;display:flex;flex-direction:column;justify-content:center}
-.tile.youtube{background:linear-gradient(135deg,#260b08,#100d0b 70%);border-color:#a92a1c}
-.tile.insta{background:linear-gradient(135deg,#261020,#100d0b 70%);border-color:#9a3d80}
-.tile .big{font:800 1.35rem Poppins,sans-serif}.tile .cta{margin-top:14px;align-self:flex-start}
-.about-row{display:flex;gap:16px;align-items:center}.mini-photo{width:78px;height:78px;object-fit:cover;object-position:center 22%;border-radius:50%;border:2px solid var(--gold)}
-.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.gallery img,.placeholder{width:100%;height:155px;object-fit:cover;object-position:center 20%;border-radius:13px;border:1px solid var(--line)}.placeholder{display:grid;place-items:center;text-align:center;padding:10px;color:#a99d80;background:#15140f}
-.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}
-footer{padding:22px 0;border-top:1px solid var(--line);color:#aaa;text-align:center;font-size:.83rem}
-@media(max-width:900px){.hero-grid{grid-template-columns:220px 1fr}.portrait-wrap{width:200px;height:200px}.follow{grid-column:1/-1;display:flex;gap:20px;align-items:center;flex-wrap:wrap}.follow h3{width:100%}.apps{grid-template-columns:repeat(2,1fr)}.tiles{grid-template-columns:1fr 1fr}.tiles .tile:nth-child(2){grid-column:1/-1;grid-row:2}}
-@media(max-width:600px){.nav{padding:12px 0;align-items:flex-start;flex-direction:column}.nav nav{gap:12px}.nav nav a{font-size:.76rem}.hero-grid{grid-template-columns:1fr;text-align:center}.portrait-wrap{width:175px;height:175px}.quote{margin-left:auto;margin-right:auto}.follow{justify-content:center}.follow a{padding:3px 7px}.apps{grid-template-columns:1fr 1fr;gap:9px}.card{padding:12px}.app-top{align-items:flex-start;flex-direction:column}.app-logo{width:52px;height:52px}.tiles{grid-template-columns:1fr}.tiles .tile:nth-child(2){grid-column:auto;grid-row:auto}.gallery{grid-template-columns:repeat(2,1fr)}.contact-grid{grid-template-columns:1fr}.section-head{align-items:flex-start;flex-direction:column}}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050505">
+  <meta name="description" content="NA.SHORIF — Content Creator, Developer and Tech Lover.">
+  <title>NA.SHORIF | Dream Big • Be Successful</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header><div class="wrap nav">
-<a class="brand" href="#home"><span id="brandName">NA.SHORIF</span><small id="brandTag">DREAM BIG · BE SUCCESSFUL</small></a>
-<nav><a href="#home">⌂ Home</a><a href="#about">About Me</a><a href="#apps">▦ Apps</a><a href="#youtube">YouTube</a><a href="#gallery">Gallery</a><a href="#social">Social Media</a><a href="#contact">Contact</a></nav>
-</div></header>
-<main>
-<section class="hero" id="home"><div class="wrap hero-grid">
-<div class="portrait-wrap"><img id="heroPhoto" src="profile.png" alt="Profile photo"></div>
-<div><div class="script">Hello, I'm</div><div class="name" id="heroName">NA.SHORIF</div><div class="role" id="heroRole">Content Creator | Digital Creator | Tech Lover</div><p class="quote" id="heroQuote">“Always try to learn something new, and share the best with everyone.”</p><a class="btn alt" href="#about">About Me →</a></div>
-<div class="follow"><h3>Follow Me</h3><div id="followLinks"></div></div>
-</div></section>
-<section id="apps"><div class="wrap"><div class="section-head"><div><h2>🤖 My Apps</h2><p class="sub">Download my latest Android apps</p></div><span class="sub">App collection</span></div><div class="apps" id="appList"></div></div></section>
-<section><div class="wrap tiles">
-<div class="card tile youtube" id="youtube"><div class="big">▶ YouTube</div><p>My YouTube Channel</p><a class="btn cta" id="youtubeButton" target="_blank" rel="noopener">Subscribe ↗</a></div>
-<div class="card tile" id="about"><div class="big">♟ About Me</div><div class="about-row"><img class="mini-photo" id="aboutPhoto" src="profile.png" alt="Profile"><p id="aboutText"></p></div><a class="btn alt cta" href="#contact">Read More →</a></div>
-<div class="card tile insta"><div class="big">◎ Instagram</div><p id="instagramLabel">@nfshorif46</p><a class="btn cta" id="instagramButton" target="_blank" rel="noopener">Follow Me ↗</a></div>
-</div></section>
-<section id="gallery"><div class="wrap"><div class="section-head"><div><h2>▧ My Gallery</h2><p class="sub">Some beautiful moments</p></div></div><div class="gallery"><img id="galleryPhoto" src="profile.png" alt="Gallery photo"><div class="placeholder">আরও ছবি যোগ হবে</div><div class="placeholder">Gallery photo</div><div class="placeholder">Gallery photo</div></div></div></section>
-<section id="social"><div class="wrap"><h2>Social Media</h2><p class="sub">আমার সব প্রোফাইল এক জায়গায়</p><div class="tiles" id="socialCards"></div></div></section>
-<section id="contact"><div class="wrap"><h2>Contact Me</h2><p class="sub">Get in touch with me</p><div class="contact-grid"><div class="card"><h3>My Website</h3><p id="domainText">nashorif46.com</p></div><div class="card"><h3>Social Contact</h3><p>যোগাযোগের জন্য Facebook বা Instagram-এ মেসেজ করুন।</p></div></div></div></section>
+<header class="topbar">
+  <a class="brand" href="#home"><span class="crown">♛</span><span><b>NA.SHORIF</b><small>Dream Big · Be Successful</small></span></a>
+  <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+  <nav id="nav">
+    <a class="active" href="#home">⌂ Home</a><a href="#about">♟ About Me</a><a href="#apps">▦ Apps</a>
+    <a href="#youtube">▶ YouTube</a><a href="#gallery">▣ Gallery</a><a href="#social">♣ Social Media</a><a href="#contact">✉ Contact</a>
+  </nav>
+</header>
+
+<main id="home">
+  <section class="hero">
+    <div class="hero-photo"><img src="assets/profile.jpg" alt="NA.SHORIF profile photo"><span class="crown-photo">♛</span></div>
+    <div class="hero-copy">
+      <p class="script">Hello, I'm</p><h1>NA.SHORIF</h1>
+      <h2>Content Creator <i>|</i> Developer <i>|</i> Tech Lover</h2>
+      <blockquote>“Always try to learn something new,<br>and share the best with everyone.”</blockquote>
+      <a class="outline-btn" href="#about">About Me&nbsp; ➜</a>
+    </div>
+    <aside class="follow" id="social"><h3>Follow Me</h3>
+      <a href="https://www.facebook.com/share/1ETR3GxAGo/" target="_blank" rel="noopener" aria-label="Facebook">🔵 <span><b>Facebook</b><small>Follow Me</small></span></a>
+      <a href="https://www.tiktok.com/@nashorif46" target="_blank" rel="noopener" aria-label="TikTok">🎵 <span><b>TikTok</b><small>Follow Me</small></span></a>
+      <a href="https://www.youtube.com/channel/UC9YbByy6dNh1TvnAQ57yl0w" target="_blank" rel="noopener" aria-label="YouTube">🔴 <span><b>YouTube</b><small>Subscribe</small></span></a>
+      <a href="https://www.instagram.com/nfshorif46?cnvx=MXUzZHd0dHhpZWJxaA==" target="_blank" rel="noopener" aria-label="Instagram">📸 <span><b>Instagram</b><small>Follow Me</small></span></a>
+    </aside>
+  </section>
+
+  <section class="apps section" id="apps">
+    <div class="section-heading"><div><span class="android">♟</span><span><h2>My Apps</h2><p>Download My Latest Android Apps</p></span></div><a class="outline-btn small" href="#apps-list">View All Apps&nbsp; ➜</a></div>
+    <div class="app-grid" id="apps-list">
+      <article class="app-card"><div class="app-icon js">JS</div><div class="app-info"><h3>JournalStudio</h3><p>Write · Save · Organize</p></div><div class="meta">⬇ 152 KB　 ♛ v1.0.0</div><a class="download" href="#">⬇ Download APK</a></article>
+      <article class="app-card"><div class="app-icon player">▶</div><div class="app-info"><h3>Video Player Pro</h3><p>Play Your Video Smoothly</p></div><div class="meta">⬇ 8.7 MB　 ♛ v2.1.0</div><a class="download" href="#">⬇ Download APK</a></article>
+      <article class="app-card"><div class="app-icon vault">♙</div><div class="app-info"><h3>Secure Vault</h3><p>Keep Your Data Safe</p></div><div class="meta">⬇ 3.5 MB　 ♛ v1.0.1</div><a class="download" href="#">⬇ Download APK</a></article>
+      <article class="app-card"><div class="app-icon clean">✦</div><div class="app-info"><h3>Phone Cleaner</h3><p>Clean & Boost Your Phone</p></div><div class="meta">⬇ 5.2 MB　 ♛ v1.0.0</div><a class="download" href="#">⬇ Download APK</a></article>
+    </div>
+  </section>
+
+  <section class="feature-grid">
+    <article class="feature youtube" id="youtube"><h2>▶ YouTube</h2><p>My YouTube Channel</p><div class="profile-row"><div class="channel-logo">♛<b>NA.SHORIF</b></div><div><h3>nfshorif <span>✓</span></h3><p>@nfshorif</p><p>Join My Channel for More Videos</p><a class="red-btn" href="https://www.youtube.com/channel/UC9YbByy6dNh1TvnAQ57yl0w" target="_blank" rel="noopener">Subscribe　♟</a></div></div></article>
+    <article class="feature about" id="about"><h2>♟ About Me</h2><p>I am NA.SHORIF. I love technology, creating useful apps, and sharing knowledge with everyone. This website is my digital world.</p><a class="outline-btn small" href="#contact">Read More&nbsp; ➜</a></article>
+    <article class="feature insta"><h2>📸 Instagram</h2><p>My Instagram Profile</p><div class="profile-row"><img src="assets/profile.jpg" alt="Profile"><div><h3>nashorif46 <span>✓</span></h3><p>Follow Me for More Photos</p><a class="pink-btn" href="https://www.instagram.com/nfshorif46?cnvx=MXUzZHd0dHhpZWJxaA==" target="_blank" rel="noopener">◎ Follow Me</a></div></div></article>
+  </section>
+
+  <section class="bottom-grid">
+    <article class="feature gallery" id="gallery"><h2>▣ My Gallery</h2><p>Some Beautiful Moments</p><div class="gallery-strip"><img src="assets/profile.jpg" alt="Gallery photo"><div class="gallery-placeholder">Your<br>Photo</div><div class="gallery-placeholder">Your<br>Photo</div><div class="gallery-placeholder">Your<br>Photo</div></div><a class="outline-btn small" href="#">View Gallery ➜</a></article>
+    <article class="feature quote"><div class="quote-mark">“</div><blockquote>Keep going...<br>Your dreams are possible.</blockquote><p>— NA.SHORIF</p></article>
+    <article class="feature contact" id="contact"><h2>✉ Contact Me</h2><p>Get in Touch With Me</p><p>✉ &nbsp; Email: <a href="mailto:nashorif46@gmail.com">nashorif46@gmail.com</a></p><p>◎ &nbsp; Website: nashorif46.com</p><p>⌖ &nbsp; Location: Noakhali, Bangladesh</p><a class="outline-btn small" href="mailto:nashorif46@gmail.com">Contact Now&nbsp; ➜</a></article>
+  </section>
 </main>
-<footer>♛ <b id="footerName" style="color:var(--gold)">NA.SHORIF</b> · © <span id="year"></span> All Rights Reserved.</footer>
-<script src="site-settings.js"></script>
-<script>
-(function(){
- const s=window.SITE_SETTINGS||{};
- const $=id=>document.getElementById(id);
- const safe=(v)=>String(v??"");
- document.title=(s.siteName||"N.F.SHORIF")+" | Official Website";
- document.documentElement.style.setProperty("--gold",s.accentColor||"#f2c94c");
- document.documentElement.style.setProperty("--bg",s.backgroundColor||"#080806");
- $("brandName").textContent=s.siteName||"N.F.SHORIF";
- $("brandTag").textContent=s.tagline||"";
- $("heroName").textContent=s.heroTitle||s.siteName||"N.F.SHORIF";
- $("heroRole").textContent=s.heroRole||"";
- $("heroQuote").textContent="“"+(s.heroQuote||"")+"”";
- $("aboutText").textContent=s.welcomeText||"";
- $("domainText").textContent=s.domain||"";
- $("footerName").textContent=s.siteName||"";
- $("year").textContent=new Date().getFullYear();
- ["heroPhoto","aboutPhoto","galleryPhoto"].forEach(id=>$(id).src=s.profileImage||"profile.png");
- const socials=Array.isArray(s.socials)?s.socials:[];
- $("followLinks").innerHTML=socials.map(x=>`<a href="${safe(x.url)}" target="_blank" rel="noopener"><b>${safe(x.icon)}</b> ${safe(x.label||x.name)}</a>`).join("");
- const apps=Array.isArray(s.apps)?s.apps:[];
- $("appList").innerHTML=apps.map(a=>`<article class="card app"><div class="app-top"><img class="app-logo" src="${safe(a.logo)}" alt="${safe(a.name)} logo"><div><h3>${safe(a.name)}</h3><p>${safe(a.description)}</p></div></div><div class="meta">${safe(a.version||"")} · ${safe(a.size||"APK")}</div><a class="download" href="${safe(a.file)}" download>${safe(a.buttonText||"Download")}</a></article>`).join("");
- const yt=socials.find(x=>x.name.toLowerCase()==="youtube");
- const insta=socials.find(x=>x.name.toLowerCase()==="instagram");
- if(yt){$("youtubeButton").href=yt.url;}
- if(insta){$("instagramButton").href=insta.url;$("instagramLabel").textContent=insta.label||insta.name;}
- $("socialCards").innerHTML=socials.map(x=>`<div class="card"><h3>${safe(x.label||x.name)}</h3><p>আমার ${safe(x.name)} প্রোফাইল দেখুন।</p><a class="btn alt" href="${safe(x.url)}" target="_blank" rel="noopener">Open ${safe(x.name)} ↗</a></div>`).join("");
-})();
-</script>
+<footer><a class="brand" href="#home"><span class="crown">♛</span><b>NA.SHORIF</b></a><p>© 2026 NA.SHORIF. All Rights Reserved. | Designed with ❤️ for a Better Digital World</p><a class="up" href="#home">↑</a></footer>
+<script src="script.js"></script>
 </body></html>
