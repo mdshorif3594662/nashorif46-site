@@ -6,7 +6,7 @@ window.SITE_SETTINGS = {
   "heroTitle": "NA.SHORIF",,
   "heroRole": "Content Creator | Digital Creator | Tech Lover",
   "heroQuote": "Always try to learn something new, and share the best with everyone.",
-  "welcomeText": "আমি N.F.SHORIF। প্রযুক্তি, নতুন কিছু শেখা এবং নিজের কাজ সবার সঙ্গে শেয়ার করতে ভালোবাসি। এই ওয়েবসাইট আমার ডিজিটাল ঠিকানা।",
+  "welcomeText": "আমি NA.SHORIF। প্রযুক্তি, নতুন কিছু শেখা এবং নিজের কাজ সবার সঙ্গে শেয়ার করতে ভালোবাসি। এই ওয়েবসাইট আমার ডিজিটাল ঠিকানা।",
   "profileImage": "profile.png",
   "accentColor": "#f2c94c",
   "backgroundColor": "#080806",
