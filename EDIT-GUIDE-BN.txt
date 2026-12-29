@@ -1,0 +1,49 @@
+N.F.SHORIF — EDITABLE WEBSITE PACKAGE
+
+এই প্যাকেজে:
+- index.html : ওয়েবসাইট
+- site-settings.js : নাম, পরিচিতি, রং, সোশ্যাল লিংক, অ্যাপের নাম/বর্ণনা/লোগো/ফাইল বদলানোর প্রধান ফাইল
+- profile.png : আপনার প্রোফাইল ছবি
+- journalstudio-logo.png : JournalStudio-এর দেওয়া লোগো
+- JournalStudio.apk : আপনার দেওয়া APK
+- CNAME : custom domain সেট করার জন্য
+
+কীভাবে পরিবর্তন করবেন:
+1) GitHub repository-তে site-settings.js খুলুন।
+2) Edit (পেন্সিল) চাপুন।
+3) নিচের মানগুলো পরিবর্তন করুন:
+   siteName = ওয়েবসাইটের নাম
+   tagline = লোগোর নিচের লেখা
+   heroTitle = হোমপেজের বড় নাম
+   heroRole = পরিচিতি লাইন
+   heroQuote = হোমপেজের ছোট বার্তা
+   welcomeText = About অংশের লেখা
+   profileImage = প্রোফাইল ছবির ফাইলের নাম
+   accentColor = সোনালি/থিমের রং (HEX)
+   socials = Facebook/TikTok/YouTube/Instagram লিংক
+   apps = অ্যাপের নাম, বিবরণ, ভার্সন, সাইজ, লোগো, APK ফাইল ও বাটনের লেখা
+4) Commit changes চাপুন। GitHub Pages-এ সাইট আপডেট হতে কয়েক মিনিট লাগতে পারে।
+
+ছবি বদলানো:
+নতুন ছবি repository-তে upload করুন, তারপর site-settings.js-এর profileImage-এ সঠিক ফাইলনাম লিখুন।
+
+নতুন অ্যাপ যোগ:
+1) APK ও লোগো ফাইল repository-তে upload করুন।
+2) site-settings.js-এর apps তালিকায় আরেকটি object যোগ করুন। JournalStudio object দেখে একই format অনুসরণ করুন।
+3) অ্যাপটি নিজের তৈরি অথবা বিতরণের অনুমতি থাকা এবং নিরাপত্তা যাচাই করা হওয়া উচিত।
+
+অনলাইনে বিনামূল্যে প্রকাশ:
+1) GitHub-এ public repository তৈরি করুন, যেমন nashorif46-site।
+2) এই ZIP extract করে ভেতরের সব ফাইল repository-র root-এ upload করুন।
+3) Repository > Settings > Pages > Build and deployment-এ Source: Deploy from a branch বেছে নিন।
+4) Branch: main এবং folder: /(root) দিয়ে Save করুন।
+5) GitHub Pages একটি free github.io address দেবে।
+
+নিজের nashorif46.com ব্যবহার:
+- ডোমেইনটি আলাদাভাবে নিবন্ধন/কিনতে হয়; আগে থেকে মালিকানা বা availability নিশ্চিত নয়।
+- অপ্রাপ্তবয়স্ক হলে ডোমেইন কেনা/অ্যাকাউন্টের কাজ অভিভাবকের সহায়তায় করুন।
+- GitHub Pages Settings > Pages > Custom domain-এ nashorif46.com বসান।
+- ডোমেইন প্রদানকারীর DNS-এ GitHub-এর দেখানো রেকর্ড বসান। DNS ছড়াতে ২৪ ঘণ্টা পর্যন্ত লাগতে পারে।
+
+গুরুত্বপূর্ণ:
+GitHub Pages একটি static hosting। সাইটে login-protected admin dashboard নেই; পরিবর্তন করতে GitHub-এ site-settings.js বা asset ফাইল edit/upload করতে হবে। Public repository ও ওয়েবসাইটে থাকা APK/ছবি/তথ্য সবাই দেখতে বা download করতে পারে। গোপন তথ্য বা password কখনো আপলোড করবেন না।
